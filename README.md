@@ -1,3 +1,1 @@
-# KoboPay infrastructure
-Owner: payments team
-On-call: Tunde
+Restart: kubectl rollout restart deployment/kobopay
